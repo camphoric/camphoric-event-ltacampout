@@ -84,7 +84,7 @@ jobs:
             requested+=("$name")
           done
           # The requested versions can move other packages through their peer
-          # ranges (import-tools 3.0.0 needs @playwright/test ^1.64.1, which
+          # ranges (import-tools 3.0.1 needs @playwright/test ^1.65.1, which
           # brings a newer Chromium): list each top-level package whose
           # installed version isn't the one package-lock.json pins
           moved=$(node -e '
