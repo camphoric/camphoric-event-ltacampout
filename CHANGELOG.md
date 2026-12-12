@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/camphoric/camphoric-event-ltacampout/compare/v1.0.2...v1.0.3) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** move to camphoric-event-import-spec 2 and import-tools 3.0.1 ([a3887aa](https://github.com/camphoric/camphoric-event-ltacampout/commit/a3887aa1a33c11a2fcb1c29e5fca2bb671667f1a))
+
 ## [1.0.2](https://github.com/camphoric/camphoric-event-ltacampout/compare/v1.0.1...v1.0.2) (2026-11-12)
 
 
