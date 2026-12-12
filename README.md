@@ -24,10 +24,11 @@ scripts/smoke-test-package.sh   # pack it, install it, and load it from its buil
 ```
 
 The event's source is TypeScript; the published package is its build (`dist/`) and its report
-templates (`reports/`). The spec is a **peer dependency** (`^1.0.0`), so Camphoric's importer loads
-one copy of it for every event; a spec major this event doesn't follow fails to install rather than
-nesting a second copy. Camphoric's `RELEASE.md` ("What a spec version means") describes how a new
-spec major is rolled out.
+templates (`reports/`). The spec is a **peer dependency** (`^1.0.0 || ^2.0.0`: spec 2.0.0 holds
+custom charge type names to lower-case letters, digits, hyphens and underscores, and this event
+defines none), so Camphoric's importer loads one copy of it for every event; a spec major this
+event doesn't follow fails to install rather than nesting a second copy. Camphoric's `RELEASE.md`
+("What a spec version means") describes how a new spec major is rolled out.
 
 To add generated registrations to an event imported into a running Camphoric, with an Admin's
 personal access token (here minted in Camphoric's development stack, beside this checkout; it
@@ -129,8 +130,8 @@ the server, and earlier versions sign in with a password v0.18.0 refuses):
 
 ```bash
 gh workflow run e2e.yml -f image_tag=v0.20.0-rc.1
-gh workflow run e2e.yml -f spec_version=1.3.0 -f tools_version=3.0.0
-gh workflow run ci.yml -f spec_version=1.3.0 -f tools_version=3.0.0
+gh workflow run e2e.yml -f spec_version=2.0.0 -f tools_version=3.0.1
+gh workflow run ci.yml -f spec_version=2.0.0 -f tools_version=3.0.1
 ```
 
 A version outside this event's range works too, such as a new major or a pre-release
